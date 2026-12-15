@@ -2,10 +2,10 @@ cask "glanceterm" do
   # version / sha256 / url are kept in sync with the latest stable GlanceTerm
   # release by .github/workflows/update-cask.yml. Currently pinned to the
   # v0.0.0-citest test build until the first stable release ships.
-  version "0.3.20"
-  sha256 "dda58f82e5fe432f44d13cb6c7a60b0d20e7a690d84692c2c562cc691eeaee1d"
+  version "0.3.22"
+  sha256 "ded68a4de6838190a85d1fe86bcbfc95a48530f96ed4863916f6e90e99858e53"
 
-  url "https://github.com/jessemaxh/GlanceTerm/releases/download/v0.3.20/GlanceTerm-0.3.20-macos-arm64.dmg"
+  url "https://github.com/jessemaxh/GlanceTerm/releases/download/v0.3.22/GlanceTerm-0.3.22-macos-arm64.dmg"
   name "GlanceTerm"
   desc "Terminal with a sidebar for managing many AI coding agents at once"
   homepage "https://github.com/jessemaxh/GlanceTerm"
